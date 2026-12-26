@@ -25,7 +25,7 @@ You may share and adapt it for noncommercial purposes, with attribution, under t
 
 ## Suggested attribution
 
-*Geographic Information System Basics: A Remixable Edition* by Jessi Breen, adapted from *Geographic Information System Basics* (v. 1.0)
+*Geographic Information System Basics: A Remixable Edition* by Jessica McCallum Breen, PhD, adapted from *Geographic Information System Basics* (v. 1.0)
 by anonymous authors (2012 Book Archive), CC BY-NC-SA 3.0. This adaptation is licensed
 CC BY-NC-SA 4.0.
 

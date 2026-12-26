@@ -4,7 +4,7 @@ project:
 book:
   title: "Geographic Information System Basics"
   subtitle: "A remixable edition (working draft)"
-  author: "Anonymous authors; adapted by Jessi Breen"
+  author: "Anonymous authors; adapted by Jessica McCallum Breen, PhD"
   chapters:
     - index.qmd
     - preface.qmd
