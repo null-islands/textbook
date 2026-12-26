@@ -1,0 +1,13 @@
+---
+title: "Before you read"
+---
+
+This is a 2012 text. The ideas hold up well: how location, scale, data models, and map design work has not changed much. The technology around them has. Expect dated screenshots, old software names, and web links that may no longer work.
+
+When the book and the course site disagree about software, follow the course site.
+
+**A few tips for reading**
+
+- Highlighted terms link to the [glossary](glossary.qmd). On a computer, hover over a term to see its definition.
+- Sections may be assigned out of order. If you meet a term you have not seen yet, look it up in the glossary.
+- This edition will keep changing. See [About this edition](index.qmd) for what is different from the original.

@@ -1,0 +1,5 @@
+---
+title: "Chapter 4: Data Models for GIS"
+---
+
+In order to visualize natural phenomena, one must first determine how to best represent geographic space. Data models are a set of rules and/or constructs used to describe and represent aspects of the real world in a computer. Two primary data models are available to complete this task: raster data models and vector data models.

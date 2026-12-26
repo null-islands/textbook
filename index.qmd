@@ -1,0 +1,34 @@
+---
+title: "About this edition"
+---
+
+This is a working adaptation of *Geographic Information System Basics* (v. 1.0),
+an open textbook by anonymous authors, as preserved by the
+[2012 Book Archive](https://2012books.lardbucket.org/) and licensed under
+[CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+At the original publisher's request, the authors and publisher are not named; see the
+archive's [attribution page](https://2012books.lardbucket.org/attribution.html).
+
+## License
+
+This adaptation is licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+You may share and adapt it for noncommercial purposes, with attribution, under the same license.
+
+## Changes from the original
+
+- Converted from the archive's PDF to Quarto (text, figures, tables, glossary, footnotes).
+- Replaced the original preface with a note to readers.
+- Linked highlighted terms to the glossary and made its capitalization consistent.
+- Corrected the captions of Figures 1.5, 5.11, 8.12, and 9.2, and the matching references in the text.
+- Added a note about the data year for Figures 6.19 to 6.22.
+
+## Suggested attribution
+
+*Geographic Information System Basics: A Remixable Edition* by Jessi Breen, adapted from *Geographic Information System Basics* (v. 1.0)
+by anonymous authors (2012 Book Archive), CC BY-NC-SA 3.0. This adaptation is licensed
+CC BY-NC-SA 4.0.
+
+::: {.callout-note}
+Some images may belong to third parties and may not be covered by this license.
+:::

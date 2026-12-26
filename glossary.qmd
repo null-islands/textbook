@@ -1,0 +1,732 @@
+---
+title: "Glossary"
+---
+
+[Accuracy]{#gl-accuracy}
+:   How close a measurement is to its actual value; often expressed as a probability. ([5.4 Data Quality](ch05/5-4-data-quality.qmd))
+
+[Active satellites]{#gl-active-satellites}
+:   Remote sensors that detect reflected responses from objects that are irradiated from artificially generated energy sources. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Additive color models]{#gl-additive-color-models}
+:   Color models that combine emitted light to display color variations and are commonly used with computer monitors, televisions, scanners, digital cameras, and video projectors. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Alphanumeric string]{#gl-alphanumeric-string}
+:   A data type made up of any simple combination of letters and numbers that may or may not form coherent words. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Append]{#gl-append}
+:   A geoprocessing technique that combines adjacent polygon datasets into a single dataset. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Arcs]{#gl-arcs}
+:   A one-dimensional object composed of multiple, explicitly connected points. Lines have the property of length. Also called a “line.” ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[ArcSDE geodatabase]{#gl-arcsde-geodatabase}
+:   A type of geodatabase developed to allow multiple editors to simultaneously work on feature datasets within a single geodatabase. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Area definition]{#gl-area-definition}
+:   The topological property stating that line segments connect to surround an area and define a polygon. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Areas]{#gl-areas}
+:   A two-dimensional feature created from multiple lines that loop back to create a “closed” feature. Areas have the properties of area and perimeter. Also called “polygons.” ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Arithmetic operators]{#gl-arithmetic-operators}
+:   A construct that performs an arithmetic function. ([6.2 Searches and Queries](ch06/6-2-searches-and-queries.qmd))
+
+[Aspect maps]{#gl-aspect-maps}
+:   A map depicting rasterized aspect values throughout its extent. ([8.4 Surface Analysis: Terrain Mapping](ch08/8-4-surface-analysis-terrain-mapping.qmd))
+
+[Attribute accuracy]{#gl-attribute-accuracy}
+:   The difference between information as recorded in an attribute table and the real-world features they represent. ([5.4 Data Quality](ch05/5-4-data-quality.qmd))
+
+[Attribute data]{#gl-attribute-data}
+:   Data that describe the qualities and characteristics of a particular phenomena. ([3.1 Data and Information](ch03/3-1-data-and-information.qmd))
+
+[Attributes]{#gl-attributes}
+:   The characteristics and qualities of features and phenomena located on the surface of the earth. ([1.3 Geographic Information Systems for Today and Beyond](ch01/1-3-geographic-information-systems-for-today-and.qmd))
+
+[AutoCAD DXF (Drawing Interchange Format or Drawing Exchange Format)]{#gl-autocad-dxf-drawing-interchange-format-or-drawing-exchange-format}
+:   A vector file format developed by Autodesk to allow interchange between engineering-based CAD (computer-aided design) software and other mapping software packages. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Boolean]{#gl-boolean}
+:   A data type whose values can be either true or false (1 or 0). ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Boolean operators]{#gl-boolean-operators}
+:   A construct that performs a logical comparison. ([6.2 Searches and Queries](ch06/6-2-searches-and-queries.qmd))
+
+[Boolean raster overlay]{#gl-boolean-raster-overlay}
+:   Pixel or grid cell values in each map are combined using boolean operators to produce a new value in the composite map. ([8.1 Basic Geoprocessing with Rasters](ch08/8-1-basic-geoprocessing-with-rasters.qmd))
+
+[Buffering]{#gl-buffering}
+:   Placing a region of specified width around a point, line, or polygon. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Cadastral map]{#gl-cadastral-map}
+:   A cadastral map shows the boundaries and ownership of land parcel. ([10.2 GIS Project Management Tools and Techniques](ch10/10-2-gis-project-management-tools-and-techniques.qmd))
+
+[Cartography]{#gl-cartography}
+:   The formal study of maps, mapping and map making. ([Chapter 2: Map Anatomy](ch02/index.qmd))
+
+[Cell-by-cell raster encoding]{#gl-cell-by-cell-raster-encoding}
+:   A minimally intensive method to encode a raster image by creating unique records for each cell value by row and column. This method is also referred to as “exhaustive enumeration.” ([4.1 Raster Data Models](ch04/4-1-raster-data-models.qmd))
+
+[Centroid]{#gl-centroid}
+:   A point at the geometric center of a polygon. This can be used to represent a polygon as a point. ([9.2 Symbology](ch09/9-2-symbology.qmd))
+
+[Choropleth maps]{#gl-choropleth-maps}
+:   A mapping technique that uses graded differences in shading, color, or symbolology to define average values of some property or quantity. ([6.3 Data Classification](ch06/6-3-data-classification.qmd))
+
+[Clause]{#gl-clause}
+:   A grammatical unit in SQL. ([6.2 Searches and Queries](ch06/6-2-searches-and-queries.qmd))
+
+[Clip]{#gl-clip}
+:   A geoprocessing operation that extracts those features from an input point, line, or polygon layer that falls within the spatial extent of a clip layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Cluster tolerance]{#gl-cluster-tolerance}
+:   A geoprocessing setting that forces nearby vertices to be snapped together if they fall within a user-specified distance. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[CMYK]{#gl-cmyk}
+:   The cyan-magenta-yellow-black color model. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Color wheel]{#gl-color-wheel}
+:   A visual representation of colors arranged according to their chromatic relationships. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Connectivity]{#gl-connectivity}
+:   The topological property of lines sharing a common node. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Constant width buffers]{#gl-constant-width-buffers}
+:   Regions of constant width around points, lines, or polygons. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Contiguity]{#gl-contiguity}
+:   The topological property of identifying adjacent polygons by recording the left and right side of each line segment. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Continuous data]{#gl-continuous-data}
+:   Data that can take on an infinite number of potential values. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Continuous features]{#gl-continuous-features}
+:   Phenomena that lack clearly defined boundaries. ([2.3 Map Abstraction](ch02/2-3-map-abstraction.qmd))
+
+[Cool colors]{#gl-cool-colors}
+:   The greens and blues of the color spectrum associated with water, sky, ice, and cooler temperatures. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Coordinate systems]{#gl-coordinate-systems}
+:   Frameworks used to determine position on the surface of the earth. ([2.2 Map Scale, Coordinate Systems, and Map Projections](ch02/2-2-map-scale-coordinate-systems-and-map.qmd))
+
+[Coverage]{#gl-coverage}
+:   A georelational file format developed by ESRI that supports multiple features types (e.g., points, lines, polygons, annotations) while also storing the topological information associated with those features. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Crowdsourcing]{#gl-crowdsourcing}
+:   The collection and reporting of spatial data by a diffuse user community. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Customer/end-user]{#gl-customer-end-user}
+:   The customer/end-user, which may or may not be the sponsor/client, is the person or people who will use the service or product. ([10.1 Project Management Basics](ch10/10-1-project-management-basics.qmd))
+
+[Data]{#gl-data}
+:   Facts, measurements, and characteristics of something of interest. ([3.1 Data and Information](ch03/3-1-data-and-information.qmd))
+
+[Data completeness]{#gl-data-completeness}
+:   The trait of a dataset comprehensively including all features required to ensure accurate mapping results. ([5.4 Data Quality](ch05/5-4-data-quality.qmd))
+
+[Data source]{#gl-data-source}
+:   A map element that provides an attribution describing where the data can be found. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Database]{#gl-database}
+:   A collection of multiple files used to collect, organize, and analyze data. ([3.1 Data and Information](ch03/3-1-data-and-information.qmd))
+
+[Database management system (DBMS)]{#gl-database-management-system-dbms}
+:   A software package that allows for the creation, storage, maintenance, manipulation, and retrieval of large datasets distributed over one or more files. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Descriptive statistics]{#gl-descriptive-statistics}
+:   Presenting data in the form of tables and charts or summarizing data through the use of simple mathematical equations. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Digital surface models (DSMs)]{#gl-digital-surface-models-dsms}
+:   USGS DEMs that include the heights of landscape features such as buildings and trees. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Digital terrain models (DTMs)]{#gl-digital-terrain-models-dtms}
+:   USGS DEMs that represent a simple, bare-earth model of the globe. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Digitization]{#gl-digitization}
+:   The conversion of analog information to digital information. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Direction]{#gl-direction}
+:   The position of a feature of phenonmenon on the surface of the earth relative to something else. ([1.2 Geographic Concepts](ch01/1-2-geographic-concepts.qmd))
+
+[Discrete data]{#gl-discrete-data}
+:   Data that can are limited to a finite number of potential values. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Discrete features]{#gl-discrete-features}
+:   Phenomena that when represented on a map have clearly defined boundaries. ([2.3 Map Abstraction](ch02/2-3-map-abstraction.qmd))
+
+[Dissolve]{#gl-dissolve}
+:   A geoprocessing technique that removes the boundary between adjacent polygons with identical values. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Distance]{#gl-distance}
+:   The amount of separation between locations. ([1.2 Geographic Concepts](ch01/1-2-geographic-concepts.qmd))
+
+[DLGs (Digital Line Graphics)]{#gl-dlgs-digital-line-graphics}
+:   The vector file format developed by the USGS that maintains information on physical and cultural features across the United States. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Double precision floating-point]{#gl-double-precision-floating-point}
+:   A floating-point data value occupying 64 bits, characterized by up to 11 bits to the left of the decimal and up to 52 bit values to the right of the decimal point. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Doughnut buffer]{#gl-doughnut-buffer}
+:   A buffer around a polygon feature that does not include the area inside the buffered polygon. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[DRGs (Digital Raster Graphics)]{#gl-drgs-digital-raster-graphics}
+:   Raster versions of USGS topographic maps that include all of the collar material from the originals. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[DTED (Digital Terrain Elevation Data)]{#gl-dted-digital-terrain-elevation-data}
+:   An elevation specific raster file format developed for military purposes such as line-of-sight analysis, 3-D visualization, and mission planning. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Dynamic maps]{#gl-dynamic-maps}
+:   Interactive and changeable representations of the earth and its resident phenomena. ([2.1 Maps and Map Types](ch02/2-1-maps-and-map-types.qmd))
+
+[ECW (Enhanced Compression Wavelet)]{#gl-ecw-enhanced-compression-wavelet}
+:   A raster file format developed by Earth Resource Mapping that supports up to 255 layers of image information and includes georeferencing information within the file structure. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Equal interval]{#gl-equal-interval}
+:   A choropleth mapping technique that sets the value ranges in each category to an equal size. ([6.3 Data Classification](ch06/6-3-data-classification.qmd))
+
+[Erase]{#gl-erase}
+:   A geoprocessing operation that preserves only those areas outside the extent of an erase layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Error propagation]{#gl-error-propagation}
+:   When inaccuracies are present in the original input and overlay layers and are carried through to an output layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[File geodatabase]{#gl-file-geodatabase}
+:   A type of geodatabase that allows only single-user editing for unique feature datasets within a geodatabase. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[First normal form]{#gl-first-normal-form}
+:   The first stage in the normalization of a relational database in which repeating groups and attributes are eliminated by placing them into a separate tables connected via primary keys and foreign keys. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Flat database]{#gl-flat-database}
+:   A database model whereby all data are stored in a single table. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Floating-point]{#gl-floating-point}
+:   A numerical data value that contains decimal digits. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Foreign key]{#gl-foreign-key}
+:   The attribute that corresponds to a primary key in an associated table. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Frame line]{#gl-frame-line}
+:   A bounding line that surrounds all the elements in the map. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Geocoding]{#gl-geocoding}
+:   Assigning latitude and longitude to phenonmena on the earth’s surface. ([1.2 Geographic Concepts](ch01/1-2-geographic-concepts.qmd))
+
+[Geodatabase]{#gl-geodatabase}
+:   A recently developed, proprietary ESRI file format that supports both vector and raster feature datasets (e.g., points, lines, polygons, annotation, JPEG, TIFF) within a single file. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Geographic association]{#gl-geographic-association}
+:   Refers to how things are related to each other in space. ([1.1 Spatial Thinking](ch01/1-1-spatial-thinking.qmd))
+
+[Geographic change]{#gl-geographic-change}
+:   Refers to the persistence, transformation, or disappearance of phenomena on the earth. ([1.1 Spatial Thinking](ch01/1-1-spatial-thinking.qmd))
+
+[Geographic coordinate system (GCS)]{#gl-geographic-coordinate-system-gcs}
+:   The three-dimensional coordinate system commonly used to define locations on the earth’s surface. ([2.2 Map Scale, Coordinate Systems, and Map Projections](ch02/2-2-map-scale-coordinate-systems-and-map.qmd))
+
+[Geographic distribution]{#gl-geographic-distribution}
+:   Describes how phenonmena are spread across the surface of the earth. ([1.1 Spatial Thinking](ch01/1-1-spatial-thinking.qmd))
+
+[Geographic information science (GIScience)]{#gl-geographic-information-science-giscience}
+:   The academic field that is concerned with advancing knowledge about geographic information. ([1.3 Geographic Information Systems for Today and Beyond](ch01/1-3-geographic-information-systems-for-today-and.qmd))
+
+[Geographic interaction]{#gl-geographic-interaction}
+:   Describes the linkages and relationships bewteen places. ([1.1 Spatial Thinking](ch01/1-1-spatial-thinking.qmd))
+
+[Geographic location]{#gl-geographic-location}
+:   The position of a phenomenon on the surface of the earth. ([1.1 Spatial Thinking](ch01/1-1-spatial-thinking.qmd))
+
+[Geoprocessing]{#gl-geoprocessing}
+:   Any operation used to manipulate spatial data. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Geospatial metadata]{#gl-geospatial-metadata}
+:   A special class of metadata that contains information about the geographic qualities of a data set. ([3.2 Data about Data](ch03/3-2-data-about-data.qmd))
+
+[Geospatial PDF (Portable Document Format)]{#gl-geospatial-pdf-portable-document-format}
+:   A nonproprietary file format developed by Adobe Systems, Inc., that allows for the representation of geometric entities such as points, lines, and polygons. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Geostationary satellites]{#gl-geostationary-satellites}
+:   Satellites that circle the earth proximal to the equator once each day. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Global operations]{#gl-global-operations}
+:   Operations performed over the entire extent of a dataset. ([8.2 Scale of Analysis](ch08/8-2-scale-of-analysis.qmd))
+
+[Global positioning system (GPS)]{#gl-global-positioning-system-gps}
+:   The network of satellites orbitting the earth, transmitting signals from which latitude and longitude can be obtained with GPS units. ([1.2 Geographic Concepts](ch01/1-2-geographic-concepts.qmd))
+
+[Graticule]{#gl-graticule}
+:   A series of grid lines representing latitude and longitude. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Heads-up digitizing]{#gl-heads-up-digitizing}
+:   A manual data capture method whereby a user traces the outlines of features on a computer screen. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Hierarchical database]{#gl-hierarchical-database}
+:   A simple database model that organizes data into a “one-to-many” association across levels. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Hillshade map]{#gl-hillshade-map}
+:   A map showing relative relief based on elevation of the desired area, the illumination source of which can be rotated and tilted to any desired angle for viewing. ([8.4 Surface Analysis: Terrain Mapping](ch08/8-4-surface-analysis-terrain-mapping.qmd))
+
+[Histogram]{#gl-histogram}
+:   A bar graph that represents the frequency of values of a quantity by vertical rectangles of varying heights and widths. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[HSL]{#gl-hsl}
+:   The hue-saturation-lightness color model. ([9.1 Color](ch09/9-1-color.qmd))
+
+[HSV]{#gl-hsv}
+:   The hue-saturation-value color model. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Hue]{#gl-hue}
+:   The dominant wavelength or color associated with a reflecting object. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Identity]{#gl-identity}
+:   An overlay method that creates an output layer with the spatial extent of the input layer but includes attribute information from an overlay. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Index grid]{#gl-index-grid}
+:   A polygon outline showing the location and extent of each map in the series. ([10.2 GIS Project Management Tools and Techniques](ch10/10-2-gis-project-management-tools-and-techniques.qmd))
+
+[Information]{#gl-information}
+:   Knowledge and insights that are acquired through the analysis of data. ([3.1 Data and Information](ch03/3-1-data-and-information.qmd))
+
+[Insets]{#gl-insets}
+:   A map within a map. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Integer]{#gl-integer}
+:   A numerical data value that does not contain decimal digits. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Interpolation]{#gl-interpolation}
+:   A potentially complex statistical technique that estimates the value of all unknown points between the known points. ([8.3 Surface Analysis: Spatial Interpolation](ch08/8-3-surface-analysis-spatial-interpolation.qmd))
+
+[Interquartile range]{#gl-interquartile-range}
+:   The difference between the first quartile (25th percentile) and the third quartile (75th percentile) of a set of ordered data. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Intersection]{#gl-intersection}
+:   An overlay method that contains common features and attributes from both the input and overlay layers. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Interval data]{#gl-interval-data}
+:   A data scale based on values with equal intervals but with no meaningful zero. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Join]{#gl-join}
+:   An operation that appends the information of one table into a second table through the use of an attribute or field that is common to both tables. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[JPEG (Joint Photographic Experts Group)]{#gl-jpeg-joint-photographic-experts-group}
+:   Raster image format that stores 8-bit values for each of the red, blue, and green colors spaces. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Kerning]{#gl-kerning}
+:   A typographic effect that alters the space between adjacent letters in a word. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[KML (Keyhole Markup Language)]{#gl-kml-keyhole-markup-language}
+:   An open-source hybrid file format developed for Google Earth. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Kriging]{#gl-kriging}
+:   A complex geostatistical technique that employs semivariograms to interpolate the values of an input point layer and is more akin to a regression analysis. ([8.3 Surface Analysis: Spatial Interpolation](ch08/8-3-surface-analysis-spatial-interpolation.qmd))
+
+[Labels]{#gl-labels}
+:   Text on a map that describes and defines mapped features. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Leader lines]{#gl-leader-lines}
+:   A thin line that ties a label to the symbol it describes. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Leading]{#gl-leading}
+:   A typographic effect that alters the vertical distance between lines of text. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Legend]{#gl-legend}
+:   A map element that describes the colors and symbols found on the map. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Line-in-polygon overlay]{#gl-line-in-polygon-overlay}
+:   An overlay technique in which each line that has any part of its extent within the overlay polygon layer will be included in an output line layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Line-on-line overlay]{#gl-line-on-line-overlay}
+:   An overlay technique in which output from this operation is a point(s) located at the intersection(s) of the two linear datasets. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Lines]{#gl-lines}
+:   A one-dimensional object composed of multiple, explicitly connected points. Lines have the property of length. Also called an “arc.” ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Local operations]{#gl-local-operations}
+:   Operations performed on a single, target cell. ([8.2 Scale of Analysis](ch08/8-2-scale-of-analysis.qmd))
+
+[Location]{#gl-location}
+:   Position on the surface of the earth. ([1.2 Geographic Concepts](ch01/1-2-geographic-concepts.qmd))
+
+[Logical consistency]{#gl-logical-consistency}
+:   A trait exhibited by data that is topologically correct. ([5.4 Data Quality](ch05/5-4-data-quality.qmd))
+
+[Long integers]{#gl-long-integers}
+:   An integer characterized by a 32-bit value. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Lossless compression]{#gl-lossless-compression}
+:   A method to reduce the file size of an image without decreasing quality. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Lossy compression]{#gl-lossy-compression}
+:   A method to reduce the file size of an image by exploiting limitations of the human eye through removal of information from that cannot be sensed. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Map abstraction]{#gl-map-abstraction}
+:   The process by which real-world phenomena are transformed into features on a map. ([2.3 Map Abstraction](ch02/2-3-map-abstraction.qmd))
+
+[Map generalization]{#gl-map-generalization}
+:   The process by which real-world features are simplified in order to be represented on a map. ([2.3 Map Abstraction](ch02/2-3-map-abstraction.qmd))
+
+[Map legend]{#gl-map-legend}
+:   A common component of a map that facilitiates interpretation and understanding. ([2.3 Map Abstraction](ch02/2-3-map-abstraction.qmd))
+
+[Map projections]{#gl-map-projections}
+:   The mathematical formulae used to tranform locations from a three-dimensional, spherical coordinate system to a two-dimensional planar system. ([2.2 Map Scale, Coordinate Systems, and Map Projections](ch02/2-2-map-scale-coordinate-systems-and-map.qmd))
+
+[Map scale]{#gl-map-scale}
+:   The factor by which phenomena on the surface of the earth are reduced in order to be shown on a map. ([2.2 Map Scale, Coordinate Systems, and Map Projections](ch02/2-2-map-scale-coordinate-systems-and-map.qmd))
+
+[Mapped area]{#gl-mapped-area}
+:   The primary geographic component of the overall map. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Mathematical raster overlay]{#gl-mathematical-raster-overlay}
+:   Pixel or grid cell values in each map are combined using mathematical operators to produce a new value in the composite map. ([8.1 Basic Geoprocessing with Rasters](ch08/8-1-basic-geoprocessing-with-rasters.qmd))
+
+[Mean]{#gl-mean}
+:   The mathematical average of a set of numbers. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Measure of distribution]{#gl-measure-of-distribution}
+:   A statistic that uses a set of numbers and their frequency of occurrence collected from measurements taken over a statistical population. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Measures of central tendency]{#gl-measures-of-central-tendency}
+:   A statistic that measures the “middle” of a dataset. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Measures of dispersion]{#gl-measures-of-dispersion}
+:   The variability, or spread, in a variable or probability distribution. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Median]{#gl-median}
+:   The value lying at the midpoint of a frequency distribution of observed values. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Mental maps]{#gl-mental-maps}
+:   Maps of the environment stored in our brains. ([1.1 Spatial Thinking](ch01/1-1-spatial-thinking.qmd))
+
+[Merge]{#gl-merge}
+:   To combine adjacent or overlapping spatial features into a single feature. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Metadata]{#gl-metadata}
+:   Data and information that describe data. ([3.2 Data about Data](ch03/3-2-data-about-data.qmd))
+
+[Mode]{#gl-mode}
+:   An average found by determining the most frequent value in a group of values. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[MrSID (Multiresolution Seamless Image Database)]{#gl-mrsid-multiresolution-seamless-image-database}
+:   A raster format developed by LizardTech, Inc., for use with large aerial photographs or satellite images, whereby portions of a compressed image can be viewed quickly without having to decompress the entire file. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Multiple ring buffers]{#gl-multiple-ring-buffers}
+:   Mulitple concentric regions of a specified width around points, lines, or polygons. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Natural breaks (or Jenks)]{#gl-natural-breaks-or-jenks}
+:   A choropleth mapping technique that places class breaks in gaps between clusters of values. ([6.3 Data Classification](ch06/6-3-data-classification.qmd))
+
+[Navigation]{#gl-navigation}
+:   The destination-oriented travel through space. ([1.2 Geographic Concepts](ch01/1-2-geographic-concepts.qmd))
+
+[Neat lines]{#gl-neat-lines}
+:   A bounding line that surrounds a single map element. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Neighborhood operations]{#gl-neighborhood-operations}
+:   Operations performed on a central, target cell and surrounding cells. ([8.2 Scale of Analysis](ch08/8-2-scale-of-analysis.qmd))
+
+[Network databases]{#gl-network-databases}
+:   A simple database model that organizes data into a “one-to-many” or “many-to-many” association across levels. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Node]{#gl-node}
+:   The intersection points where two or more arcs meet. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Nominal]{#gl-nominal}
+:   A data scale that records the name of features but that does not allow for numerical, scalar comparisons between one object and another. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Ordinal data]{#gl-ordinal-data}
+:   A data scale that places attribute information into ranks. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Orientation]{#gl-orientation}
+:   A map elements that notifies the viewer of the directionality of the map. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Orthophotos]{#gl-orthophotos}
+:   Vertical photographs that have been geometrically “corrected” to remove the curvature and terrain-induced error from images. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Overlay]{#gl-overlay}
+:   The process of integrating two or more map layers on the same map. ([2.1 Maps and Map Types](ch02/2-1-maps-and-map-types.qmd))
+
+[Passive satellites]{#gl-passive-satellites}
+:   Remote sensors that detect the reflected or emitted electromagnetic radiation from natural sources. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Personal geodatabase]{#gl-personal-geodatabase}
+:   A type of geodatabase developed for single-user editing, whereby two editors cannot work on the same geodatabase at a given time. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Pictograms]{#gl-pictograms}
+:   A picture that represents a word or an idea by illustration. ([9.2 Symbology](ch09/9-2-symbology.qmd))
+
+[PNG (Portable Network Graphics)]{#gl-png-portable-network-graphics}
+:   Raster image format that stores 24-bit values for each of the red, blue, and green colors spaces. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Point-in-polygon overlay]{#gl-point-in-polygon-overlay}
+:   An overlay technique that creates an output point layer that includes all the points occurring within the spatial extent of the overlay layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Points]{#gl-points}
+:   A zero-dimensional object containing a single coordinate pair. In a GIS, points have only the property of location. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Polygon-in-polygon overlay]{#gl-polygon-in-polygon-overlay}
+:   An overlay technique in which a polygon input and overlay layers are combined to create an output polygon layer with the extent of the overlay. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Polygon-on-line overlay]{#gl-polygon-on-line-overlay}
+:   An overlay technique in which polygon features that overlay lines are selected and subsequently preserved in an output layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Polygon-on-point overlay]{#gl-polygon-on-point-overlay}
+:   An overlay technique that creates a polygon layer from those input polygons that overlay features in a point layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Polygons]{#gl-polygons}
+:   A two-dimensional feature created from multiple lines that loop back to create a “closed” feature. Polygons have the properties of area and perimeter. Also called “areas.” ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Positional accuracy]{#gl-positional-accuracy}
+:   The probability of a feature being within +/− units of either its true location on earth (absolute positional accuracy) or its location in relation to other mapped features (relative positional accuracy). ([5.4 Data Quality](ch05/5-4-data-quality.qmd))
+
+[Positive spatial autocorrelation]{#gl-positive-spatial-autocorrelation}
+:   The result of similar values occurring near by each other. ([8.3 Surface Analysis: Spatial Interpolation](ch08/8-3-surface-analysis-spatial-interpolation.qmd))
+
+[Precision]{#gl-precision}
+:   The variance of a value when repeated measurements are taken. ([5.4 Data Quality](ch05/5-4-data-quality.qmd))
+
+[Primary data]{#gl-primary-data}
+:   Data that are collected firsthand. ([3.2 Data about Data](ch03/3-2-data-about-data.qmd))
+
+[Primary data capture]{#gl-primary-data-capture}
+:   A direct data acquisition methodology that is associated with an in-the-field effort. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Primary key]{#gl-primary-key}
+:   The attribute whose value uniquely identifies a particular record in an attribute table. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Process groups]{#gl-process-groups}
+:   Process groups outline and organize a multitude of individual activities and actions that project managers must employ to achieve the overall goals of the project. ([10.1 Project Management Basics](ch10/10-1-project-management-basics.qmd))
+
+[Project]{#gl-project}
+:   A temporary endeavor undertaken to create a unique product or service as a means of achieving an organizational goal. ([10.1 Project Management Basics](ch10/10-1-project-management-basics.qmd))
+
+[Project management knowledge areas]{#gl-project-management-knowledge-areas}
+:   Project management knowledge areas represent those subject areas that managers must be cognizant of to ensure that all the goals of the project will be met. ([10.1 Project Management Basics](ch10/10-1-project-management-basics.qmd))
+
+[Project manager]{#gl-project-manager}
+:   An employee with the responsibility of planning, executing, and closing a given project. ([10.1 Project Management Basics](ch10/10-1-project-management-basics.qmd))
+
+[Proportional symbols]{#gl-proportional-symbols}
+:   Symbols whose size are directly related to the value of the data point being symbolized. ([9.2 Symbology](ch09/9-2-symbology.qmd))
+
+[Proprietary data]{#gl-proprietary-data}
+:   Data that must be purchased and are subject to certain terms of use. ([3.3 Finding Data](ch03/3-3-finding-data.qmd))
+
+[Public data]{#gl-public-data}
+:   Data that can be shared and distributed freely. ([3.3 Finding Data](ch03/3-3-finding-data.qmd))
+
+[Quad-tree raster encoding]{#gl-quad-tree-raster-encoding}
+:   A method used to encode raster images by dividing the raster into a hierarchy of quadrants that are subdivided based on similarly valued pixels. ([4.1 Raster Data Models](ch04/4-1-raster-data-models.qmd))
+
+[Quantile]{#gl-quantile}
+:   A choropleth mapping technique that classifies data into a predefined number of categories with an equal number of units in each category. ([6.3 Data Classification](ch06/6-3-data-classification.qmd))
+
+[Queries]{#gl-queries}
+:   Searches or inquiries. ([6.2 Searches and Queries](ch06/6-2-searches-and-queries.qmd))
+
+[Radiometric resolution]{#gl-radiometric-resolution}
+:   The sensitivity of a remote sensor to variations in brightness. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Range]{#gl-range}
+:   The difference between the highest and lowest values in a dataset. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Range graded]{#gl-range-graded}
+:   Grouping raw data into classes with each class represented by a differently sized symbol. ([9.2 Symbology](ch09/9-2-symbology.qmd))
+
+[Ratio data]{#gl-ratio-data}
+:   A data scale based on values with equal intervals and a meaningful zero. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Reference map]{#gl-reference-map}
+:   The family of maps that are used to locate features on the surface of the earth. ([2.1 Maps and Map Types](ch02/2-1-maps-and-map-types.qmd))
+
+[Relate]{#gl-relate}
+:   An operation that temporarily associates two attribute tables through the use of an attribute or field that is common to both tables while keeping the tables physically separate. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Relational database]{#gl-relational-database}
+:   A database model that relates information across multiple tables according to primary and foreign keys. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Relational database management system (RDBMS)]{#gl-relational-database-management-system-rdbms}
+:   A software package that records information in such a way that data can be accessed without reorganization of the tables. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Relational operator]{#gl-relational-operator}
+:   A construct that tests a relation between two entities. ([6.2 Searches and Queries](ch06/6-2-searches-and-queries.qmd))
+
+[Relational raster overlay]{#gl-relational-raster-overlay}
+:   Pixel or grid cell values in each map are combined using relational operators to produce a new value in the composite map. ([8.1 Basic Geoprocessing with Rasters](ch08/8-1-basic-geoprocessing-with-rasters.qmd))
+
+[RGB]{#gl-rgb}
+:   The red-green-blue color model. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Run-length raster encoding]{#gl-run-length-raster-encoding}
+:   A method to encode raster images by employing runs of similarly valued pixels. ([4.1 Raster Data Models](ch04/4-1-raster-data-models.qmd))
+
+[Saturation]{#gl-saturation}
+:   The intensity of color. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Scale]{#gl-scale}
+:   A map element that describes the map dimensions. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Second normal form]{#gl-second-normal-form}
+:   The second stage in the normalization of a relational database in which all nonkey attributes are made dependent on the primary key. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[Secondary data]{#gl-secondary-data}
+:   Data that are collected by someone else or a different party. ([3.2 Data about Data](ch03/3-2-data-about-data.qmd))
+
+[Secondary data capture]{#gl-secondary-data-capture}
+:   An indirect data acquisition methodology that utilizes the vast amount of existing data available in both digital and hard-copy formats. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Select]{#gl-select}
+:   To define a subset of the larger set of data points or locales. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Selection]{#gl-selection}
+:   A defined subset of the larger set of data points or locales. ([6.2 Searches and Queries](ch06/6-2-searches-and-queries.qmd))
+
+[Serif]{#gl-serif}
+:   A typeface in which each character has small strokes at the ends of the lines that form it. Serifs are found in typestyles such as Times New Roman, Palatino, Garamond, and Baskerville. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Setback buffers]{#gl-setback-buffers}
+:   A buffer around a polygon feature that only extends inside of the polygon boundary. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Shades]{#gl-shades}
+:   Gray-toned colors produced by adding black to the original hue. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Shapefile]{#gl-shapefile}
+:   A common set of files used by many geographic information system (GIS) software programs that contain both spatial and attribute data. ([3.3 Finding Data](ch03/3-3-finding-data.qmd))
+
+[Short integers]{#gl-short-integers}
+:   An integer characterized by a 16-bit value. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Single precision floating-point]{#gl-single-precision-floating-point}
+:   A floating-point data value occupying 32 bits, characterized by up to 7 bits to the left of the decimal and up to 23 bit values to the right of the decimal point. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Sliver]{#gl-sliver}
+:   A narrow gap formed when the shared boundary of two polygons do not meet exactly. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Slivers]{#gl-slivers}
+:   A narrow gap formed when the shared boundary of two polygons do not meet exactly. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Slope maps]{#gl-slope-maps}
+:   A map depicting rasterized slope values throughout its extent. ([8.4 Surface Analysis: Terrain Mapping](ch08/8-4-surface-analysis-terrain-mapping.qmd))
+
+[Space]{#gl-space}
+:   The conceptual expanse or void that is filled with geographic phenomena. ([1.2 Geographic Concepts](ch01/1-2-geographic-concepts.qmd))
+
+[Spaghetti data model]{#gl-spaghetti-data-model}
+:   A data model in which each point, line, and/or polygon feature is represented as a string of X, Y coordinate pairs with no inherent structure. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Spatial data]{#gl-spatial-data}
+:   Facts about the location and position of phenomena on the earth’s surface. ([1.3 Geographic Information Systems for Today and Beyond](ch01/1-3-geographic-information-systems-for-today-and.qmd))
+
+[Spatial resolution]{#gl-spatial-resolution}
+:   The smallest distance between two adjacent features that can be detected in an image. ([4.1 Raster Data Models](ch04/4-1-raster-data-models.qmd))
+
+[Spectral resolution]{#gl-spectral-resolution}
+:   The ability of a sensor to resolve wavelength intervals, also called bands, within the electromagnetic spectrum. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Split]{#gl-split}
+:   A geoprocessing operation that divides an input layer into two or more layers based on a split layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Sponsor/client]{#gl-sponsor-client}
+:   The sponsor/client hires the project manager and his or her project team to provide some services and/or products. ([10.1 Project Management Basics](ch10/10-1-project-management-basics.qmd))
+
+[SQL (Structured Query Language)]{#gl-sql-structured-query-language}
+:   A programming language designed to manage data in a relational database. ([6.2 Searches and Queries](ch06/6-2-searches-and-queries.qmd))
+
+[Standard deviation]{#gl-standard-deviation}
+:   A measure of the dispersion of a set of data from its mean. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Subtractive color models]{#gl-subtractive-color-models}
+:   Color models that involve the mixing of paints, dyes, or inks on a white page to create full color ranges. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Sun-synchronous satellites]{#gl-sun-synchronous-satellites}
+:   Satellites that synchronize a near-polar orbit with the sun’s illumination. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Surface]{#gl-surface}
+:   A vector or raster dataset that contains an attribute value for every locale throughout its extent. ([8.3 Surface Analysis: Spatial Interpolation](ch08/8-3-surface-analysis-spatial-interpolation.qmd))
+
+[Symbolization]{#gl-symbolization}
+:   The use of various text, icons, and symbols to represent real-world features. ([2.3 Map Abstraction](ch02/2-3-map-abstraction.qmd))
+
+[Symmetrical difference]{#gl-symmetrical-difference}
+:   An overlay method that contains those areas common to only one of the feature datasets. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[Tablet digitizing]{#gl-tablet-digitizing}
+:   A manual data capture method whereby a user enters coordinate information into a computer through the use of a digitizing tablet and a digitizing puck. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Target cell]{#gl-target-cell}
+:   Cell found in the center of the 3-by-3 moving window. ([8.2 Scale of Analysis](ch08/8-2-scale-of-analysis.qmd))
+
+[Temporal accuracy]{#gl-temporal-accuracy}
+:   The potential error related to the age or timeliness of a dataset. ([5.4 Data Quality](ch05/5-4-data-quality.qmd))
+
+[Temporal resolution]{#gl-temporal-resolution}
+:   The amount of time between each image collection period determined by the repeat cycle of a satellite’s orbit. ([4.3 Satellite Imagery and Aerial Photography](ch04/4-3-satellite-imagery-and-aerial-photography.qmd))
+
+[Terrain (elevation) analysis]{#gl-terrain-elevation-analysis}
+:   Vector or raster dataset that contains an attribute value for every locale throughout its extent. ([8.4 Surface Analysis: Terrain Mapping](ch08/8-4-surface-analysis-terrain-mapping.qmd))
+
+[Texture]{#gl-texture}
+:   The compactness of the marks that make up the symbol, also referred to as spacing. ([9.2 Symbology](ch09/9-2-symbology.qmd))
+
+[Thematic maps]{#gl-thematic-maps}
+:   The family of maps that are about a particular topic or theme. ([2.1 Maps and Map Types](ch02/2-1-maps-and-map-types.qmd))
+
+[Third normal form]{#gl-third-normal-form}
+:   The third stage in the normalization of a relational database in which all nonprimary keys are made mutually exclusive. ([5.2 Geospatial Database Management](ch05/5-2-geospatial-database-management.qmd))
+
+[TIFF (Tagged Image File Format)]{#gl-tiff-tagged-image-file-format}
+:   Raster image format that stores 16-bit values for each of the red, blue, and green colors spaces. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[TIGER/Line (Topologically Integrated Geographic Encoding and Referencing system)]{#gl-tiger-line-topologically-integrated-geographic-encoding-and-referencing-system}
+:   A vector file format developed by the US Census Bureau including map features such as census tracts, roads, railroads, buildings, rivers, and other features that support and improve the bureau’s ability to collect census information. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[TIN (Triangulated Irregular Network)]{#gl-tin-triangulated-irregular-network}
+:   A vector data structure that uses contiguous, nonoverlapping triangles to represent elevation. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Tint]{#gl-tint}
+:   Colors produced by adding white to the original hue. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Title]{#gl-title}
+:   A map header that provides an overall descriptor of the map’s purpose. ([9.3 Cartographic Design](ch09/9-3-cartographic-design.qmd))
+
+[Topological data model]{#gl-topological-data-model}
+:   A data model characterized by the inclusion of topology. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Topology]{#gl-topology}
+:   A set of rules that models the relationship between neighboring points, lines, and polygons and determines how they share geometry. Topology is also concerned with preserving spatial properties when the forms are bent, stretched, or placed under similar geometric transformation. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Union]{#gl-union}
+:   An overlay method that preserves all features, attribute information, and spatial extents from an input layer. ([7.2 Multiple Layer Analysis](ch07/7-2-multiple-layer-analysis.qmd))
+
+[USGS DEM (US Geological Survey Digital Elevation Model)]{#gl-usgs-dem-us-geological-survey-digital-elevation-model}
+:   A raster file format developed by the USGS to represent elevation. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[USGS SDTS (Spatial Data Transfer Standard) DEM]{#gl-usgs-sdts-spatial-data-transfer-standard-dem}
+:   A distribution format for transferring USGS DEMs from one computer to another with zero data loss. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
+
+[Value]{#gl-value}
+:   The amount of white or black in the color. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Variable width buffers]{#gl-variable-width-buffers}
+:   Regions of variable width around points, lines, or polygons. ([7.1 Single Layer Analysis](ch07/7-1-single-layer-analysis.qmd))
+
+[Variance]{#gl-variance}
+:   A measure of the difference between a set of data points and their mean values. ([6.1 Descriptions and Summaries](ch06/6-1-descriptions-and-summaries.qmd))
+
+[Vectorization]{#gl-vectorization}
+:   The process of converting raster graphics to vector graphics. ([5.1 Geographic Data Acquisition](ch05/5-1-geographic-data-acquisition.qmd))
+
+[Vertex]{#gl-vertex}
+:   A corner or a point where lines meet. ([4.2 Vector Data Models](ch04/4-2-vector-data-models.qmd))
+
+[Viewshed analysis]{#gl-viewshed-analysis}
+:   The processing of determining the areas visible from a specific location. ([8.4 Surface Analysis: Terrain Mapping](ch08/8-4-surface-analysis-terrain-mapping.qmd))
+
+[Warm colors]{#gl-warm-colors}
+:   The yellows and reds of the color spectrum associated with fire, heat, sun, and warmer temperatures. ([9.1 Color](ch09/9-1-color.qmd))
+
+[Watershed analyses]{#gl-watershed-analyses}
+:   The process of determining the direction of water flow over a desired area. ([8.4 Surface Analysis: Terrain Mapping](ch08/8-4-surface-analysis-terrain-mapping.qmd))
+
+[World file]{#gl-world-file}
+:   A plaintext data file that specifies the locations and transformations of a feature dataset. ([5.3 File Formats](ch05/5-3-file-formats.qmd))
