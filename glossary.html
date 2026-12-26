@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Appendix A — Glossary – Geographic Information System Basics</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch10/10-2-gis-project-management-tools-and-techniques.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-99913b7803b80b0c1d2b970a25816663.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./glossary.html">Appendices</a></li><li class="breadcrumb-item"><a href="./glossary.html"><span class="chapter-title">Glossary</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Geographic Information System Basics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">About this edition</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./preface.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Before you read</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch01/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 1: Introduction</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01/1-1-spatial-thinking.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.1 Spatial Thinking</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01/1-2-geographic-concepts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.2 Geographic Concepts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01/1-3-geographic-information-systems-for-today-and.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1.3 Geographic Information Systems for Today and Beyond</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch02/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 2: Map Anatomy</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02/2-1-maps-and-map-types.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.1 Maps and Map Types</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02/2-2-map-scale-coordinate-systems-and-map.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.2 Map Scale, Coordinate Systems, and Map Projections</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02/2-3-map-abstraction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.3 Map Abstraction</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch03/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 3: Data, Information, and Where to Find Them</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03/3-1-data-and-information.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.1 Data and Information</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03/3-2-data-about-data.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.2 Data about Data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03/3-3-finding-data.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3.3 Finding Data</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch04/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 4: Data Models for GIS</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04/4-1-raster-data-models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.1 Raster Data Models</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04/4-2-vector-data-models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.2 Vector Data Models</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4.3 Satellite Imagery and Aerial Photography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch05/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 5: Geospatial Data Management</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05/5-1-geographic-data-acquisition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5.1 Geographic Data Acquisition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05/5-2-geospatial-database-management.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5.2 Geospatial Database Management</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05/5-3-file-formats.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5.3 File Formats</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05/5-4-data-quality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5.4 Data Quality</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch06/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6: Data Characteristics and Visualization</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06/6-1-descriptions-and-summaries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6.1 Descriptions and Summaries</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06/6-2-searches-and-queries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6.2 Searches and Queries</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06/6-3-data-classification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6.3 Data Classification</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch07/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 7: Geospatial Analysis I: Vector Operations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07/7-1-single-layer-analysis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7.1 Single Layer Analysis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07/7-2-multiple-layer-analysis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7.2 Multiple Layer Analysis</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch08/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 8: Geospatial Analysis II: Raster Data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08/8-1-basic-geoprocessing-with-rasters.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8.1 Basic Geoprocessing with Rasters</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08/8-2-scale-of-analysis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8.2 Scale of Analysis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08/8-3-surface-analysis-spatial-interpolation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8.3 Surface Analysis: Spatial Interpolation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08/8-4-surface-analysis-terrain-mapping.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8.4 Surface Analysis: Terrain Mapping</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch09/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 9: Cartographic Principles</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09/9-1-color.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9.1 Color</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09/9-2-symbology.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9.2 Symbology</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09/9-3-cartographic-design.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9.3 Cartographic Design</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./ch10/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 10: GIS Project Management</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10/10-1-project-management-basics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10.1 Project Management Basics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10/10-2-gis-project-management-tools-and-techniques.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10.2 GIS Project Management Tools and Techniques</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Glossary</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./glossary.html">Appendices</a></li><li class="breadcrumb-item"><a href="./glossary.html"><span class="chapter-title">Glossary</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Appendix A — Glossary</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<dl>
+<dt><span id="gl-accuracy">Accuracy</span></dt>
+<dd>
+How close a measurement is to its actual value; often expressed as a probability. (<a href="./ch05/5-4-data-quality.html">5.4 Data Quality</a>)
+</dd>
+<dt><span id="gl-active-satellites">Active satellites</span></dt>
+<dd>
+Remote sensors that detect reflected responses from objects that are irradiated from artificially generated energy sources. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-additive-color-models">Additive color models</span></dt>
+<dd>
+Color models that combine emitted light to display color variations and are commonly used with computer monitors, televisions, scanners, digital cameras, and video projectors. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-alphanumeric-string">Alphanumeric string</span></dt>
+<dd>
+A data type made up of any simple combination of letters and numbers that may or may not form coherent words. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-append">Append</span></dt>
+<dd>
+A geoprocessing technique that combines adjacent polygon datasets into a single dataset. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-arcs">Arcs</span></dt>
+<dd>
+A one-dimensional object composed of multiple, explicitly connected points. Lines have the property of length. Also called a “line.” (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-arcsde-geodatabase">ArcSDE geodatabase</span></dt>
+<dd>
+A type of geodatabase developed to allow multiple editors to simultaneously work on feature datasets within a single geodatabase. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-area-definition">Area definition</span></dt>
+<dd>
+The topological property stating that line segments connect to surround an area and define a polygon. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-areas">Areas</span></dt>
+<dd>
+A two-dimensional feature created from multiple lines that loop back to create a “closed” feature. Areas have the properties of area and perimeter. Also called “polygons.” (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-arithmetic-operators">Arithmetic operators</span></dt>
+<dd>
+A construct that performs an arithmetic function. (<a href="./ch06/6-2-searches-and-queries.html">6.2 Searches and Queries</a>)
+</dd>
+<dt><span id="gl-aspect-maps">Aspect maps</span></dt>
+<dd>
+A map depicting rasterized aspect values throughout its extent. (<a href="./ch08/8-4-surface-analysis-terrain-mapping.html">8.4 Surface Analysis: Terrain Mapping</a>)
+</dd>
+<dt><span id="gl-attribute-accuracy">Attribute accuracy</span></dt>
+<dd>
+The difference between information as recorded in an attribute table and the real-world features they represent. (<a href="./ch05/5-4-data-quality.html">5.4 Data Quality</a>)
+</dd>
+<dt><span id="gl-attribute-data">Attribute data</span></dt>
+<dd>
+Data that describe the qualities and characteristics of a particular phenomena. (<a href="./ch03/3-1-data-and-information.html">3.1 Data and Information</a>)
+</dd>
+<dt><span id="gl-attributes">Attributes</span></dt>
+<dd>
+The characteristics and qualities of features and phenomena located on the surface of the earth. (<a href="./ch01/1-3-geographic-information-systems-for-today-and.html">1.3 Geographic Information Systems for Today and Beyond</a>)
+</dd>
+<dt><span id="gl-autocad-dxf-drawing-interchange-format-or-drawing-exchange-format">AutoCAD DXF (Drawing Interchange Format or Drawing Exchange Format)</span></dt>
+<dd>
+A vector file format developed by Autodesk to allow interchange between engineering-based CAD (computer-aided design) software and other mapping software packages. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-boolean">Boolean</span></dt>
+<dd>
+A data type whose values can be either true or false (1 or 0). (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-boolean-operators">Boolean operators</span></dt>
+<dd>
+A construct that performs a logical comparison. (<a href="./ch06/6-2-searches-and-queries.html">6.2 Searches and Queries</a>)
+</dd>
+<dt><span id="gl-boolean-raster-overlay">Boolean raster overlay</span></dt>
+<dd>
+Pixel or grid cell values in each map are combined using boolean operators to produce a new value in the composite map. (<a href="./ch08/8-1-basic-geoprocessing-with-rasters.html">8.1 Basic Geoprocessing with Rasters</a>)
+</dd>
+<dt><span id="gl-buffering">Buffering</span></dt>
+<dd>
+Placing a region of specified width around a point, line, or polygon. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-cadastral-map">Cadastral map</span></dt>
+<dd>
+A cadastral map shows the boundaries and ownership of land parcel. (<a href="./ch10/10-2-gis-project-management-tools-and-techniques.html">10.2 GIS Project Management Tools and Techniques</a>)
+</dd>
+<dt><span id="gl-cartography">Cartography</span></dt>
+<dd>
+The formal study of maps, mapping and map making. (<a href="./ch02/index.html">Chapter 2: Map Anatomy</a>)
+</dd>
+<dt><span id="gl-cell-by-cell-raster-encoding">Cell-by-cell raster encoding</span></dt>
+<dd>
+A minimally intensive method to encode a raster image by creating unique records for each cell value by row and column. This method is also referred to as “exhaustive enumeration.” (<a href="./ch04/4-1-raster-data-models.html">4.1 Raster Data Models</a>)
+</dd>
+<dt><span id="gl-centroid">Centroid</span></dt>
+<dd>
+A point at the geometric center of a polygon. This can be used to represent a polygon as a point. (<a href="./ch09/9-2-symbology.html">9.2 Symbology</a>)
+</dd>
+<dt><span id="gl-choropleth-maps">Choropleth maps</span></dt>
+<dd>
+A mapping technique that uses graded differences in shading, color, or symbolology to define average values of some property or quantity. (<a href="./ch06/6-3-data-classification.html">6.3 Data Classification</a>)
+</dd>
+<dt><span id="gl-clause">Clause</span></dt>
+<dd>
+A grammatical unit in SQL. (<a href="./ch06/6-2-searches-and-queries.html">6.2 Searches and Queries</a>)
+</dd>
+<dt><span id="gl-clip">Clip</span></dt>
+<dd>
+A geoprocessing operation that extracts those features from an input point, line, or polygon layer that falls within the spatial extent of a clip layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-cluster-tolerance">Cluster tolerance</span></dt>
+<dd>
+A geoprocessing setting that forces nearby vertices to be snapped together if they fall within a user-specified distance. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-cmyk">CMYK</span></dt>
+<dd>
+The cyan-magenta-yellow-black color model. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-color-wheel">Color wheel</span></dt>
+<dd>
+A visual representation of colors arranged according to their chromatic relationships. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-connectivity">Connectivity</span></dt>
+<dd>
+The topological property of lines sharing a common node. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-constant-width-buffers">Constant width buffers</span></dt>
+<dd>
+Regions of constant width around points, lines, or polygons. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-contiguity">Contiguity</span></dt>
+<dd>
+The topological property of identifying adjacent polygons by recording the left and right side of each line segment. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-continuous-data">Continuous data</span></dt>
+<dd>
+Data that can take on an infinite number of potential values. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-continuous-features">Continuous features</span></dt>
+<dd>
+Phenomena that lack clearly defined boundaries. (<a href="./ch02/2-3-map-abstraction.html">2.3 Map Abstraction</a>)
+</dd>
+<dt><span id="gl-cool-colors">Cool colors</span></dt>
+<dd>
+The greens and blues of the color spectrum associated with water, sky, ice, and cooler temperatures. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-coordinate-systems">Coordinate systems</span></dt>
+<dd>
+Frameworks used to determine position on the surface of the earth. (<a href="./ch02/2-2-map-scale-coordinate-systems-and-map.html">2.2 Map Scale, Coordinate Systems, and Map Projections</a>)
+</dd>
+<dt><span id="gl-coverage">Coverage</span></dt>
+<dd>
+A georelational file format developed by ESRI that supports multiple features types (e.g., points, lines, polygons, annotations) while also storing the topological information associated with those features. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-crowdsourcing">Crowdsourcing</span></dt>
+<dd>
+The collection and reporting of spatial data by a diffuse user community. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-customer-end-user">Customer/end-user</span></dt>
+<dd>
+The customer/end-user, which may or may not be the sponsor/client, is the person or people who will use the service or product. (<a href="./ch10/10-1-project-management-basics.html">10.1 Project Management Basics</a>)
+</dd>
+<dt><span id="gl-data">Data</span></dt>
+<dd>
+Facts, measurements, and characteristics of something of interest. (<a href="./ch03/3-1-data-and-information.html">3.1 Data and Information</a>)
+</dd>
+<dt><span id="gl-data-completeness">Data completeness</span></dt>
+<dd>
+The trait of a dataset comprehensively including all features required to ensure accurate mapping results. (<a href="./ch05/5-4-data-quality.html">5.4 Data Quality</a>)
+</dd>
+<dt><span id="gl-data-source">Data source</span></dt>
+<dd>
+A map element that provides an attribution describing where the data can be found. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-database">Database</span></dt>
+<dd>
+A collection of multiple files used to collect, organize, and analyze data. (<a href="./ch03/3-1-data-and-information.html">3.1 Data and Information</a>)
+</dd>
+<dt><span id="gl-database-management-system-dbms">Database management system (DBMS)</span></dt>
+<dd>
+A software package that allows for the creation, storage, maintenance, manipulation, and retrieval of large datasets distributed over one or more files. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-descriptive-statistics">Descriptive statistics</span></dt>
+<dd>
+Presenting data in the form of tables and charts or summarizing data through the use of simple mathematical equations. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-digital-surface-models-dsms">Digital surface models (DSMs)</span></dt>
+<dd>
+USGS DEMs that include the heights of landscape features such as buildings and trees. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-digital-terrain-models-dtms">Digital terrain models (DTMs)</span></dt>
+<dd>
+USGS DEMs that represent a simple, bare-earth model of the globe. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-digitization">Digitization</span></dt>
+<dd>
+The conversion of analog information to digital information. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-direction">Direction</span></dt>
+<dd>
+The position of a feature of phenonmenon on the surface of the earth relative to something else. (<a href="./ch01/1-2-geographic-concepts.html">1.2 Geographic Concepts</a>)
+</dd>
+<dt><span id="gl-discrete-data">Discrete data</span></dt>
+<dd>
+Data that can are limited to a finite number of potential values. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-discrete-features">Discrete features</span></dt>
+<dd>
+Phenomena that when represented on a map have clearly defined boundaries. (<a href="./ch02/2-3-map-abstraction.html">2.3 Map Abstraction</a>)
+</dd>
+<dt><span id="gl-dissolve">Dissolve</span></dt>
+<dd>
+A geoprocessing technique that removes the boundary between adjacent polygons with identical values. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-distance">Distance</span></dt>
+<dd>
+The amount of separation between locations. (<a href="./ch01/1-2-geographic-concepts.html">1.2 Geographic Concepts</a>)
+</dd>
+<dt><span id="gl-dlgs-digital-line-graphics">DLGs (Digital Line Graphics)</span></dt>
+<dd>
+The vector file format developed by the USGS that maintains information on physical and cultural features across the United States. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-double-precision-floating-point">Double precision floating-point</span></dt>
+<dd>
+A floating-point data value occupying 64 bits, characterized by up to 11 bits to the left of the decimal and up to 52 bit values to the right of the decimal point. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-doughnut-buffer">Doughnut buffer</span></dt>
+<dd>
+A buffer around a polygon feature that does not include the area inside the buffered polygon. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-drgs-digital-raster-graphics">DRGs (Digital Raster Graphics)</span></dt>
+<dd>
+Raster versions of USGS topographic maps that include all of the collar material from the originals. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-dted-digital-terrain-elevation-data">DTED (Digital Terrain Elevation Data)</span></dt>
+<dd>
+An elevation specific raster file format developed for military purposes such as line-of-sight analysis, 3-D visualization, and mission planning. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-dynamic-maps">Dynamic maps</span></dt>
+<dd>
+Interactive and changeable representations of the earth and its resident phenomena. (<a href="./ch02/2-1-maps-and-map-types.html">2.1 Maps and Map Types</a>)
+</dd>
+<dt><span id="gl-ecw-enhanced-compression-wavelet">ECW (Enhanced Compression Wavelet)</span></dt>
+<dd>
+A raster file format developed by Earth Resource Mapping that supports up to 255 layers of image information and includes georeferencing information within the file structure. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-equal-interval">Equal interval</span></dt>
+<dd>
+A choropleth mapping technique that sets the value ranges in each category to an equal size. (<a href="./ch06/6-3-data-classification.html">6.3 Data Classification</a>)
+</dd>
+<dt><span id="gl-erase">Erase</span></dt>
+<dd>
+A geoprocessing operation that preserves only those areas outside the extent of an erase layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-error-propagation">Error propagation</span></dt>
+<dd>
+When inaccuracies are present in the original input and overlay layers and are carried through to an output layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-file-geodatabase">File geodatabase</span></dt>
+<dd>
+A type of geodatabase that allows only single-user editing for unique feature datasets within a geodatabase. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-first-normal-form">First normal form</span></dt>
+<dd>
+The first stage in the normalization of a relational database in which repeating groups and attributes are eliminated by placing them into a separate tables connected via primary keys and foreign keys. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-flat-database">Flat database</span></dt>
+<dd>
+A database model whereby all data are stored in a single table. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-floating-point">Floating-point</span></dt>
+<dd>
+A numerical data value that contains decimal digits. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-foreign-key">Foreign key</span></dt>
+<dd>
+The attribute that corresponds to a primary key in an associated table. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-frame-line">Frame line</span></dt>
+<dd>
+A bounding line that surrounds all the elements in the map. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-geocoding">Geocoding</span></dt>
+<dd>
+Assigning latitude and longitude to phenonmena on the earth’s surface. (<a href="./ch01/1-2-geographic-concepts.html">1.2 Geographic Concepts</a>)
+</dd>
+<dt><span id="gl-geodatabase">Geodatabase</span></dt>
+<dd>
+A recently developed, proprietary ESRI file format that supports both vector and raster feature datasets (e.g., points, lines, polygons, annotation, JPEG, TIFF) within a single file. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-geographic-association">Geographic association</span></dt>
+<dd>
+Refers to how things are related to each other in space. (<a href="./ch01/1-1-spatial-thinking.html">1.1 Spatial Thinking</a>)
+</dd>
+<dt><span id="gl-geographic-change">Geographic change</span></dt>
+<dd>
+Refers to the persistence, transformation, or disappearance of phenomena on the earth. (<a href="./ch01/1-1-spatial-thinking.html">1.1 Spatial Thinking</a>)
+</dd>
+<dt><span id="gl-geographic-coordinate-system-gcs">Geographic coordinate system (GCS)</span></dt>
+<dd>
+The three-dimensional coordinate system commonly used to define locations on the earth’s surface. (<a href="./ch02/2-2-map-scale-coordinate-systems-and-map.html">2.2 Map Scale, Coordinate Systems, and Map Projections</a>)
+</dd>
+<dt><span id="gl-geographic-distribution">Geographic distribution</span></dt>
+<dd>
+Describes how phenonmena are spread across the surface of the earth. (<a href="./ch01/1-1-spatial-thinking.html">1.1 Spatial Thinking</a>)
+</dd>
+<dt><span id="gl-geographic-information-science-giscience">Geographic information science (GIScience)</span></dt>
+<dd>
+The academic field that is concerned with advancing knowledge about geographic information. (<a href="./ch01/1-3-geographic-information-systems-for-today-and.html">1.3 Geographic Information Systems for Today and Beyond</a>)
+</dd>
+<dt><span id="gl-geographic-interaction">Geographic interaction</span></dt>
+<dd>
+Describes the linkages and relationships bewteen places. (<a href="./ch01/1-1-spatial-thinking.html">1.1 Spatial Thinking</a>)
+</dd>
+<dt><span id="gl-geographic-location">Geographic location</span></dt>
+<dd>
+The position of a phenomenon on the surface of the earth. (<a href="./ch01/1-1-spatial-thinking.html">1.1 Spatial Thinking</a>)
+</dd>
+<dt><span id="gl-geoprocessing">Geoprocessing</span></dt>
+<dd>
+Any operation used to manipulate spatial data. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-geospatial-metadata">Geospatial metadata</span></dt>
+<dd>
+A special class of metadata that contains information about the geographic qualities of a data set. (<a href="./ch03/3-2-data-about-data.html">3.2 Data about Data</a>)
+</dd>
+<dt><span id="gl-geospatial-pdf-portable-document-format">Geospatial PDF (Portable Document Format)</span></dt>
+<dd>
+A nonproprietary file format developed by Adobe Systems, Inc., that allows for the representation of geometric entities such as points, lines, and polygons. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-geostationary-satellites">Geostationary satellites</span></dt>
+<dd>
+Satellites that circle the earth proximal to the equator once each day. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-global-operations">Global operations</span></dt>
+<dd>
+Operations performed over the entire extent of a dataset. (<a href="./ch08/8-2-scale-of-analysis.html">8.2 Scale of Analysis</a>)
+</dd>
+<dt><span id="gl-global-positioning-system-gps">Global positioning system (GPS)</span></dt>
+<dd>
+The network of satellites orbitting the earth, transmitting signals from which latitude and longitude can be obtained with GPS units. (<a href="./ch01/1-2-geographic-concepts.html">1.2 Geographic Concepts</a>)
+</dd>
+<dt><span id="gl-graticule">Graticule</span></dt>
+<dd>
+A series of grid lines representing latitude and longitude. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-heads-up-digitizing">Heads-up digitizing</span></dt>
+<dd>
+A manual data capture method whereby a user traces the outlines of features on a computer screen. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-hierarchical-database">Hierarchical database</span></dt>
+<dd>
+A simple database model that organizes data into a “one-to-many” association across levels. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-hillshade-map">Hillshade map</span></dt>
+<dd>
+A map showing relative relief based on elevation of the desired area, the illumination source of which can be rotated and tilted to any desired angle for viewing. (<a href="./ch08/8-4-surface-analysis-terrain-mapping.html">8.4 Surface Analysis: Terrain Mapping</a>)
+</dd>
+<dt><span id="gl-histogram">Histogram</span></dt>
+<dd>
+A bar graph that represents the frequency of values of a quantity by vertical rectangles of varying heights and widths. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-hsl">HSL</span></dt>
+<dd>
+The hue-saturation-lightness color model. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-hsv">HSV</span></dt>
+<dd>
+The hue-saturation-value color model. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-hue">Hue</span></dt>
+<dd>
+The dominant wavelength or color associated with a reflecting object. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-identity">Identity</span></dt>
+<dd>
+An overlay method that creates an output layer with the spatial extent of the input layer but includes attribute information from an overlay. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-index-grid">Index grid</span></dt>
+<dd>
+A polygon outline showing the location and extent of each map in the series. (<a href="./ch10/10-2-gis-project-management-tools-and-techniques.html">10.2 GIS Project Management Tools and Techniques</a>)
+</dd>
+<dt><span id="gl-information">Information</span></dt>
+<dd>
+Knowledge and insights that are acquired through the analysis of data. (<a href="./ch03/3-1-data-and-information.html">3.1 Data and Information</a>)
+</dd>
+<dt><span id="gl-insets">Insets</span></dt>
+<dd>
+A map within a map. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-integer">Integer</span></dt>
+<dd>
+A numerical data value that does not contain decimal digits. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-interpolation">Interpolation</span></dt>
+<dd>
+A potentially complex statistical technique that estimates the value of all unknown points between the known points. (<a href="./ch08/8-3-surface-analysis-spatial-interpolation.html">8.3 Surface Analysis: Spatial Interpolation</a>)
+</dd>
+<dt><span id="gl-interquartile-range">Interquartile range</span></dt>
+<dd>
+The difference between the first quartile (25th percentile) and the third quartile (75th percentile) of a set of ordered data. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-intersection">Intersection</span></dt>
+<dd>
+An overlay method that contains common features and attributes from both the input and overlay layers. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-interval-data">Interval data</span></dt>
+<dd>
+A data scale based on values with equal intervals but with no meaningful zero. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-join">Join</span></dt>
+<dd>
+An operation that appends the information of one table into a second table through the use of an attribute or field that is common to both tables. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-jpeg-joint-photographic-experts-group">JPEG (Joint Photographic Experts Group)</span></dt>
+<dd>
+Raster image format that stores 8-bit values for each of the red, blue, and green colors spaces. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-kerning">Kerning</span></dt>
+<dd>
+A typographic effect that alters the space between adjacent letters in a word. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-kml-keyhole-markup-language">KML (Keyhole Markup Language)</span></dt>
+<dd>
+An open-source hybrid file format developed for Google Earth. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-kriging">Kriging</span></dt>
+<dd>
+A complex geostatistical technique that employs semivariograms to interpolate the values of an input point layer and is more akin to a regression analysis. (<a href="./ch08/8-3-surface-analysis-spatial-interpolation.html">8.3 Surface Analysis: Spatial Interpolation</a>)
+</dd>
+<dt><span id="gl-labels">Labels</span></dt>
+<dd>
+Text on a map that describes and defines mapped features. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-leader-lines">Leader lines</span></dt>
+<dd>
+A thin line that ties a label to the symbol it describes. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-leading">Leading</span></dt>
+<dd>
+A typographic effect that alters the vertical distance between lines of text. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-legend">Legend</span></dt>
+<dd>
+A map element that describes the colors and symbols found on the map. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-line-in-polygon-overlay">Line-in-polygon overlay</span></dt>
+<dd>
+An overlay technique in which each line that has any part of its extent within the overlay polygon layer will be included in an output line layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-line-on-line-overlay">Line-on-line overlay</span></dt>
+<dd>
+An overlay technique in which output from this operation is a point(s) located at the intersection(s) of the two linear datasets. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-lines">Lines</span></dt>
+<dd>
+A one-dimensional object composed of multiple, explicitly connected points. Lines have the property of length. Also called an “arc.” (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-local-operations">Local operations</span></dt>
+<dd>
+Operations performed on a single, target cell. (<a href="./ch08/8-2-scale-of-analysis.html">8.2 Scale of Analysis</a>)
+</dd>
+<dt><span id="gl-location">Location</span></dt>
+<dd>
+Position on the surface of the earth. (<a href="./ch01/1-2-geographic-concepts.html">1.2 Geographic Concepts</a>)
+</dd>
+<dt><span id="gl-logical-consistency">Logical consistency</span></dt>
+<dd>
+A trait exhibited by data that is topologically correct. (<a href="./ch05/5-4-data-quality.html">5.4 Data Quality</a>)
+</dd>
+<dt><span id="gl-long-integers">Long integers</span></dt>
+<dd>
+An integer characterized by a 32-bit value. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-lossless-compression">Lossless compression</span></dt>
+<dd>
+A method to reduce the file size of an image without decreasing quality. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-lossy-compression">Lossy compression</span></dt>
+<dd>
+A method to reduce the file size of an image by exploiting limitations of the human eye through removal of information from that cannot be sensed. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-map-abstraction">Map abstraction</span></dt>
+<dd>
+The process by which real-world phenomena are transformed into features on a map. (<a href="./ch02/2-3-map-abstraction.html">2.3 Map Abstraction</a>)
+</dd>
+<dt><span id="gl-map-generalization">Map generalization</span></dt>
+<dd>
+The process by which real-world features are simplified in order to be represented on a map. (<a href="./ch02/2-3-map-abstraction.html">2.3 Map Abstraction</a>)
+</dd>
+<dt><span id="gl-map-legend">Map legend</span></dt>
+<dd>
+A common component of a map that facilitiates interpretation and understanding. (<a href="./ch02/2-3-map-abstraction.html">2.3 Map Abstraction</a>)
+</dd>
+<dt><span id="gl-map-projections">Map projections</span></dt>
+<dd>
+The mathematical formulae used to tranform locations from a three-dimensional, spherical coordinate system to a two-dimensional planar system. (<a href="./ch02/2-2-map-scale-coordinate-systems-and-map.html">2.2 Map Scale, Coordinate Systems, and Map Projections</a>)
+</dd>
+<dt><span id="gl-map-scale">Map scale</span></dt>
+<dd>
+The factor by which phenomena on the surface of the earth are reduced in order to be shown on a map. (<a href="./ch02/2-2-map-scale-coordinate-systems-and-map.html">2.2 Map Scale, Coordinate Systems, and Map Projections</a>)
+</dd>
+<dt><span id="gl-mapped-area">Mapped area</span></dt>
+<dd>
+The primary geographic component of the overall map. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-mathematical-raster-overlay">Mathematical raster overlay</span></dt>
+<dd>
+Pixel or grid cell values in each map are combined using mathematical operators to produce a new value in the composite map. (<a href="./ch08/8-1-basic-geoprocessing-with-rasters.html">8.1 Basic Geoprocessing with Rasters</a>)
+</dd>
+<dt><span id="gl-mean">Mean</span></dt>
+<dd>
+The mathematical average of a set of numbers. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-measure-of-distribution">Measure of distribution</span></dt>
+<dd>
+A statistic that uses a set of numbers and their frequency of occurrence collected from measurements taken over a statistical population. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-measures-of-central-tendency">Measures of central tendency</span></dt>
+<dd>
+A statistic that measures the “middle” of a dataset. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-measures-of-dispersion">Measures of dispersion</span></dt>
+<dd>
+The variability, or spread, in a variable or probability distribution. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-median">Median</span></dt>
+<dd>
+The value lying at the midpoint of a frequency distribution of observed values. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-mental-maps">Mental maps</span></dt>
+<dd>
+Maps of the environment stored in our brains. (<a href="./ch01/1-1-spatial-thinking.html">1.1 Spatial Thinking</a>)
+</dd>
+<dt><span id="gl-merge">Merge</span></dt>
+<dd>
+To combine adjacent or overlapping spatial features into a single feature. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-metadata">Metadata</span></dt>
+<dd>
+Data and information that describe data. (<a href="./ch03/3-2-data-about-data.html">3.2 Data about Data</a>)
+</dd>
+<dt><span id="gl-mode">Mode</span></dt>
+<dd>
+An average found by determining the most frequent value in a group of values. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-mrsid-multiresolution-seamless-image-database">MrSID (Multiresolution Seamless Image Database)</span></dt>
+<dd>
+A raster format developed by LizardTech, Inc., for use with large aerial photographs or satellite images, whereby portions of a compressed image can be viewed quickly without having to decompress the entire file. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-multiple-ring-buffers">Multiple ring buffers</span></dt>
+<dd>
+Mulitple concentric regions of a specified width around points, lines, or polygons. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-natural-breaks-or-jenks">Natural breaks (or Jenks)</span></dt>
+<dd>
+A choropleth mapping technique that places class breaks in gaps between clusters of values. (<a href="./ch06/6-3-data-classification.html">6.3 Data Classification</a>)
+</dd>
+<dt><span id="gl-navigation">Navigation</span></dt>
+<dd>
+The destination-oriented travel through space. (<a href="./ch01/1-2-geographic-concepts.html">1.2 Geographic Concepts</a>)
+</dd>
+<dt><span id="gl-neat-lines">Neat lines</span></dt>
+<dd>
+A bounding line that surrounds a single map element. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-neighborhood-operations">Neighborhood operations</span></dt>
+<dd>
+Operations performed on a central, target cell and surrounding cells. (<a href="./ch08/8-2-scale-of-analysis.html">8.2 Scale of Analysis</a>)
+</dd>
+<dt><span id="gl-network-databases">Network databases</span></dt>
+<dd>
+A simple database model that organizes data into a “one-to-many” or “many-to-many” association across levels. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-node">Node</span></dt>
+<dd>
+The intersection points where two or more arcs meet. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-nominal">Nominal</span></dt>
+<dd>
+A data scale that records the name of features but that does not allow for numerical, scalar comparisons between one object and another. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-ordinal-data">Ordinal data</span></dt>
+<dd>
+A data scale that places attribute information into ranks. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-orientation">Orientation</span></dt>
+<dd>
+A map elements that notifies the viewer of the directionality of the map. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-orthophotos">Orthophotos</span></dt>
+<dd>
+Vertical photographs that have been geometrically “corrected” to remove the curvature and terrain-induced error from images. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-overlay">Overlay</span></dt>
+<dd>
+The process of integrating two or more map layers on the same map. (<a href="./ch02/2-1-maps-and-map-types.html">2.1 Maps and Map Types</a>)
+</dd>
+<dt><span id="gl-passive-satellites">Passive satellites</span></dt>
+<dd>
+Remote sensors that detect the reflected or emitted electromagnetic radiation from natural sources. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-personal-geodatabase">Personal geodatabase</span></dt>
+<dd>
+A type of geodatabase developed for single-user editing, whereby two editors cannot work on the same geodatabase at a given time. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-pictograms">Pictograms</span></dt>
+<dd>
+A picture that represents a word or an idea by illustration. (<a href="./ch09/9-2-symbology.html">9.2 Symbology</a>)
+</dd>
+<dt><span id="gl-png-portable-network-graphics">PNG (Portable Network Graphics)</span></dt>
+<dd>
+Raster image format that stores 24-bit values for each of the red, blue, and green colors spaces. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-point-in-polygon-overlay">Point-in-polygon overlay</span></dt>
+<dd>
+An overlay technique that creates an output point layer that includes all the points occurring within the spatial extent of the overlay layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-points">Points</span></dt>
+<dd>
+A zero-dimensional object containing a single coordinate pair. In a GIS, points have only the property of location. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-polygon-in-polygon-overlay">Polygon-in-polygon overlay</span></dt>
+<dd>
+An overlay technique in which a polygon input and overlay layers are combined to create an output polygon layer with the extent of the overlay. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-polygon-on-line-overlay">Polygon-on-line overlay</span></dt>
+<dd>
+An overlay technique in which polygon features that overlay lines are selected and subsequently preserved in an output layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-polygon-on-point-overlay">Polygon-on-point overlay</span></dt>
+<dd>
+An overlay technique that creates a polygon layer from those input polygons that overlay features in a point layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-polygons">Polygons</span></dt>
+<dd>
+A two-dimensional feature created from multiple lines that loop back to create a “closed” feature. Polygons have the properties of area and perimeter. Also called “areas.” (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-positional-accuracy">Positional accuracy</span></dt>
+<dd>
+The probability of a feature being within +/− units of either its true location on earth (absolute positional accuracy) or its location in relation to other mapped features (relative positional accuracy). (<a href="./ch05/5-4-data-quality.html">5.4 Data Quality</a>)
+</dd>
+<dt><span id="gl-positive-spatial-autocorrelation">Positive spatial autocorrelation</span></dt>
+<dd>
+The result of similar values occurring near by each other. (<a href="./ch08/8-3-surface-analysis-spatial-interpolation.html">8.3 Surface Analysis: Spatial Interpolation</a>)
+</dd>
+<dt><span id="gl-precision">Precision</span></dt>
+<dd>
+The variance of a value when repeated measurements are taken. (<a href="./ch05/5-4-data-quality.html">5.4 Data Quality</a>)
+</dd>
+<dt><span id="gl-primary-data">Primary data</span></dt>
+<dd>
+Data that are collected firsthand. (<a href="./ch03/3-2-data-about-data.html">3.2 Data about Data</a>)
+</dd>
+<dt><span id="gl-primary-data-capture">Primary data capture</span></dt>
+<dd>
+A direct data acquisition methodology that is associated with an in-the-field effort. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-primary-key">Primary key</span></dt>
+<dd>
+The attribute whose value uniquely identifies a particular record in an attribute table. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-process-groups">Process groups</span></dt>
+<dd>
+Process groups outline and organize a multitude of individual activities and actions that project managers must employ to achieve the overall goals of the project. (<a href="./ch10/10-1-project-management-basics.html">10.1 Project Management Basics</a>)
+</dd>
+<dt><span id="gl-project">Project</span></dt>
+<dd>
+A temporary endeavor undertaken to create a unique product or service as a means of achieving an organizational goal. (<a href="./ch10/10-1-project-management-basics.html">10.1 Project Management Basics</a>)
+</dd>
+<dt><span id="gl-project-management-knowledge-areas">Project management knowledge areas</span></dt>
+<dd>
+Project management knowledge areas represent those subject areas that managers must be cognizant of to ensure that all the goals of the project will be met. (<a href="./ch10/10-1-project-management-basics.html">10.1 Project Management Basics</a>)
+</dd>
+<dt><span id="gl-project-manager">Project manager</span></dt>
+<dd>
+An employee with the responsibility of planning, executing, and closing a given project. (<a href="./ch10/10-1-project-management-basics.html">10.1 Project Management Basics</a>)
+</dd>
+<dt><span id="gl-proportional-symbols">Proportional symbols</span></dt>
+<dd>
+Symbols whose size are directly related to the value of the data point being symbolized. (<a href="./ch09/9-2-symbology.html">9.2 Symbology</a>)
+</dd>
+<dt><span id="gl-proprietary-data">Proprietary data</span></dt>
+<dd>
+Data that must be purchased and are subject to certain terms of use. (<a href="./ch03/3-3-finding-data.html">3.3 Finding Data</a>)
+</dd>
+<dt><span id="gl-public-data">Public data</span></dt>
+<dd>
+Data that can be shared and distributed freely. (<a href="./ch03/3-3-finding-data.html">3.3 Finding Data</a>)
+</dd>
+<dt><span id="gl-quad-tree-raster-encoding">Quad-tree raster encoding</span></dt>
+<dd>
+A method used to encode raster images by dividing the raster into a hierarchy of quadrants that are subdivided based on similarly valued pixels. (<a href="./ch04/4-1-raster-data-models.html">4.1 Raster Data Models</a>)
+</dd>
+<dt><span id="gl-quantile">Quantile</span></dt>
+<dd>
+A choropleth mapping technique that classifies data into a predefined number of categories with an equal number of units in each category. (<a href="./ch06/6-3-data-classification.html">6.3 Data Classification</a>)
+</dd>
+<dt><span id="gl-queries">Queries</span></dt>
+<dd>
+Searches or inquiries. (<a href="./ch06/6-2-searches-and-queries.html">6.2 Searches and Queries</a>)
+</dd>
+<dt><span id="gl-radiometric-resolution">Radiometric resolution</span></dt>
+<dd>
+The sensitivity of a remote sensor to variations in brightness. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-range">Range</span></dt>
+<dd>
+The difference between the highest and lowest values in a dataset. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-range-graded">Range graded</span></dt>
+<dd>
+Grouping raw data into classes with each class represented by a differently sized symbol. (<a href="./ch09/9-2-symbology.html">9.2 Symbology</a>)
+</dd>
+<dt><span id="gl-ratio-data">Ratio data</span></dt>
+<dd>
+A data scale based on values with equal intervals and a meaningful zero. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-reference-map">Reference map</span></dt>
+<dd>
+The family of maps that are used to locate features on the surface of the earth. (<a href="./ch02/2-1-maps-and-map-types.html">2.1 Maps and Map Types</a>)
+</dd>
+<dt><span id="gl-relate">Relate</span></dt>
+<dd>
+An operation that temporarily associates two attribute tables through the use of an attribute or field that is common to both tables while keeping the tables physically separate. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-relational-database">Relational database</span></dt>
+<dd>
+A database model that relates information across multiple tables according to primary and foreign keys. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-relational-database-management-system-rdbms">Relational database management system (RDBMS)</span></dt>
+<dd>
+A software package that records information in such a way that data can be accessed without reorganization of the tables. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-relational-operator">Relational operator</span></dt>
+<dd>
+A construct that tests a relation between two entities. (<a href="./ch06/6-2-searches-and-queries.html">6.2 Searches and Queries</a>)
+</dd>
+<dt><span id="gl-relational-raster-overlay">Relational raster overlay</span></dt>
+<dd>
+Pixel or grid cell values in each map are combined using relational operators to produce a new value in the composite map. (<a href="./ch08/8-1-basic-geoprocessing-with-rasters.html">8.1 Basic Geoprocessing with Rasters</a>)
+</dd>
+<dt><span id="gl-rgb">RGB</span></dt>
+<dd>
+The red-green-blue color model. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-run-length-raster-encoding">Run-length raster encoding</span></dt>
+<dd>
+A method to encode raster images by employing runs of similarly valued pixels. (<a href="./ch04/4-1-raster-data-models.html">4.1 Raster Data Models</a>)
+</dd>
+<dt><span id="gl-saturation">Saturation</span></dt>
+<dd>
+The intensity of color. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-scale">Scale</span></dt>
+<dd>
+A map element that describes the map dimensions. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-second-normal-form">Second normal form</span></dt>
+<dd>
+The second stage in the normalization of a relational database in which all nonkey attributes are made dependent on the primary key. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-secondary-data">Secondary data</span></dt>
+<dd>
+Data that are collected by someone else or a different party. (<a href="./ch03/3-2-data-about-data.html">3.2 Data about Data</a>)
+</dd>
+<dt><span id="gl-secondary-data-capture">Secondary data capture</span></dt>
+<dd>
+An indirect data acquisition methodology that utilizes the vast amount of existing data available in both digital and hard-copy formats. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-select">Select</span></dt>
+<dd>
+To define a subset of the larger set of data points or locales. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-selection">Selection</span></dt>
+<dd>
+A defined subset of the larger set of data points or locales. (<a href="./ch06/6-2-searches-and-queries.html">6.2 Searches and Queries</a>)
+</dd>
+<dt><span id="gl-serif">Serif</span></dt>
+<dd>
+A typeface in which each character has small strokes at the ends of the lines that form it. Serifs are found in typestyles such as Times New Roman, Palatino, Garamond, and Baskerville. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-setback-buffers">Setback buffers</span></dt>
+<dd>
+A buffer around a polygon feature that only extends inside of the polygon boundary. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-shades">Shades</span></dt>
+<dd>
+Gray-toned colors produced by adding black to the original hue. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-shapefile">Shapefile</span></dt>
+<dd>
+A common set of files used by many geographic information system (GIS) software programs that contain both spatial and attribute data. (<a href="./ch03/3-3-finding-data.html">3.3 Finding Data</a>)
+</dd>
+<dt><span id="gl-short-integers">Short integers</span></dt>
+<dd>
+An integer characterized by a 16-bit value. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-single-precision-floating-point">Single precision floating-point</span></dt>
+<dd>
+A floating-point data value occupying 32 bits, characterized by up to 7 bits to the left of the decimal and up to 23 bit values to the right of the decimal point. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-sliver">Sliver</span></dt>
+<dd>
+A narrow gap formed when the shared boundary of two polygons do not meet exactly. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-slivers">Slivers</span></dt>
+<dd>
+A narrow gap formed when the shared boundary of two polygons do not meet exactly. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-slope-maps">Slope maps</span></dt>
+<dd>
+A map depicting rasterized slope values throughout its extent. (<a href="./ch08/8-4-surface-analysis-terrain-mapping.html">8.4 Surface Analysis: Terrain Mapping</a>)
+</dd>
+<dt><span id="gl-space">Space</span></dt>
+<dd>
+The conceptual expanse or void that is filled with geographic phenomena. (<a href="./ch01/1-2-geographic-concepts.html">1.2 Geographic Concepts</a>)
+</dd>
+<dt><span id="gl-spaghetti-data-model">Spaghetti data model</span></dt>
+<dd>
+A data model in which each point, line, and/or polygon feature is represented as a string of X, Y coordinate pairs with no inherent structure. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-spatial-data">Spatial data</span></dt>
+<dd>
+Facts about the location and position of phenomena on the earth’s surface. (<a href="./ch01/1-3-geographic-information-systems-for-today-and.html">1.3 Geographic Information Systems for Today and Beyond</a>)
+</dd>
+<dt><span id="gl-spatial-resolution">Spatial resolution</span></dt>
+<dd>
+The smallest distance between two adjacent features that can be detected in an image. (<a href="./ch04/4-1-raster-data-models.html">4.1 Raster Data Models</a>)
+</dd>
+<dt><span id="gl-spectral-resolution">Spectral resolution</span></dt>
+<dd>
+The ability of a sensor to resolve wavelength intervals, also called bands, within the electromagnetic spectrum. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-split">Split</span></dt>
+<dd>
+A geoprocessing operation that divides an input layer into two or more layers based on a split layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-sponsor-client">Sponsor/client</span></dt>
+<dd>
+The sponsor/client hires the project manager and his or her project team to provide some services and/or products. (<a href="./ch10/10-1-project-management-basics.html">10.1 Project Management Basics</a>)
+</dd>
+<dt><span id="gl-sql-structured-query-language">SQL (Structured Query Language)</span></dt>
+<dd>
+A programming language designed to manage data in a relational database. (<a href="./ch06/6-2-searches-and-queries.html">6.2 Searches and Queries</a>)
+</dd>
+<dt><span id="gl-standard-deviation">Standard deviation</span></dt>
+<dd>
+A measure of the dispersion of a set of data from its mean. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-subtractive-color-models">Subtractive color models</span></dt>
+<dd>
+Color models that involve the mixing of paints, dyes, or inks on a white page to create full color ranges. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-sun-synchronous-satellites">Sun-synchronous satellites</span></dt>
+<dd>
+Satellites that synchronize a near-polar orbit with the sun’s illumination. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-surface">Surface</span></dt>
+<dd>
+A vector or raster dataset that contains an attribute value for every locale throughout its extent. (<a href="./ch08/8-3-surface-analysis-spatial-interpolation.html">8.3 Surface Analysis: Spatial Interpolation</a>)
+</dd>
+<dt><span id="gl-symbolization">Symbolization</span></dt>
+<dd>
+The use of various text, icons, and symbols to represent real-world features. (<a href="./ch02/2-3-map-abstraction.html">2.3 Map Abstraction</a>)
+</dd>
+<dt><span id="gl-symmetrical-difference">Symmetrical difference</span></dt>
+<dd>
+An overlay method that contains those areas common to only one of the feature datasets. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-tablet-digitizing">Tablet digitizing</span></dt>
+<dd>
+A manual data capture method whereby a user enters coordinate information into a computer through the use of a digitizing tablet and a digitizing puck. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-target-cell">Target cell</span></dt>
+<dd>
+Cell found in the center of the 3-by-3 moving window. (<a href="./ch08/8-2-scale-of-analysis.html">8.2 Scale of Analysis</a>)
+</dd>
+<dt><span id="gl-temporal-accuracy">Temporal accuracy</span></dt>
+<dd>
+The potential error related to the age or timeliness of a dataset. (<a href="./ch05/5-4-data-quality.html">5.4 Data Quality</a>)
+</dd>
+<dt><span id="gl-temporal-resolution">Temporal resolution</span></dt>
+<dd>
+The amount of time between each image collection period determined by the repeat cycle of a satellite’s orbit. (<a href="./ch04/4-3-satellite-imagery-and-aerial-photography.html">4.3 Satellite Imagery and Aerial Photography</a>)
+</dd>
+<dt><span id="gl-terrain-elevation-analysis">Terrain (elevation) analysis</span></dt>
+<dd>
+Vector or raster dataset that contains an attribute value for every locale throughout its extent. (<a href="./ch08/8-4-surface-analysis-terrain-mapping.html">8.4 Surface Analysis: Terrain Mapping</a>)
+</dd>
+<dt><span id="gl-texture">Texture</span></dt>
+<dd>
+The compactness of the marks that make up the symbol, also referred to as spacing. (<a href="./ch09/9-2-symbology.html">9.2 Symbology</a>)
+</dd>
+<dt><span id="gl-thematic-maps">Thematic maps</span></dt>
+<dd>
+The family of maps that are about a particular topic or theme. (<a href="./ch02/2-1-maps-and-map-types.html">2.1 Maps and Map Types</a>)
+</dd>
+<dt><span id="gl-third-normal-form">Third normal form</span></dt>
+<dd>
+The third stage in the normalization of a relational database in which all nonprimary keys are made mutually exclusive. (<a href="./ch05/5-2-geospatial-database-management.html">5.2 Geospatial Database Management</a>)
+</dd>
+<dt><span id="gl-tiff-tagged-image-file-format">TIFF (Tagged Image File Format)</span></dt>
+<dd>
+Raster image format that stores 16-bit values for each of the red, blue, and green colors spaces. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-tiger-line-topologically-integrated-geographic-encoding-and-referencing-system">TIGER/Line (Topologically Integrated Geographic Encoding and Referencing system)</span></dt>
+<dd>
+A vector file format developed by the US Census Bureau including map features such as census tracts, roads, railroads, buildings, rivers, and other features that support and improve the bureau’s ability to collect census information. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-tin-triangulated-irregular-network">TIN (Triangulated Irregular Network)</span></dt>
+<dd>
+A vector data structure that uses contiguous, nonoverlapping triangles to represent elevation. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-tint">Tint</span></dt>
+<dd>
+Colors produced by adding white to the original hue. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-title">Title</span></dt>
+<dd>
+A map header that provides an overall descriptor of the map’s purpose. (<a href="./ch09/9-3-cartographic-design.html">9.3 Cartographic Design</a>)
+</dd>
+<dt><span id="gl-topological-data-model">Topological data model</span></dt>
+<dd>
+A data model characterized by the inclusion of topology. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-topology">Topology</span></dt>
+<dd>
+A set of rules that models the relationship between neighboring points, lines, and polygons and determines how they share geometry. Topology is also concerned with preserving spatial properties when the forms are bent, stretched, or placed under similar geometric transformation. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-union">Union</span></dt>
+<dd>
+An overlay method that preserves all features, attribute information, and spatial extents from an input layer. (<a href="./ch07/7-2-multiple-layer-analysis.html">7.2 Multiple Layer Analysis</a>)
+</dd>
+<dt><span id="gl-usgs-dem-us-geological-survey-digital-elevation-model">USGS DEM (US Geological Survey Digital Elevation Model)</span></dt>
+<dd>
+A raster file format developed by the USGS to represent elevation. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-usgs-sdts-spatial-data-transfer-standard-dem">USGS SDTS (Spatial Data Transfer Standard) DEM</span></dt>
+<dd>
+A distribution format for transferring USGS DEMs from one computer to another with zero data loss. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+<dt><span id="gl-value">Value</span></dt>
+<dd>
+The amount of white or black in the color. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-variable-width-buffers">Variable width buffers</span></dt>
+<dd>
+Regions of variable width around points, lines, or polygons. (<a href="./ch07/7-1-single-layer-analysis.html">7.1 Single Layer Analysis</a>)
+</dd>
+<dt><span id="gl-variance">Variance</span></dt>
+<dd>
+A measure of the difference between a set of data points and their mean values. (<a href="./ch06/6-1-descriptions-and-summaries.html">6.1 Descriptions and Summaries</a>)
+</dd>
+<dt><span id="gl-vectorization">Vectorization</span></dt>
+<dd>
+The process of converting raster graphics to vector graphics. (<a href="./ch05/5-1-geographic-data-acquisition.html">5.1 Geographic Data Acquisition</a>)
+</dd>
+<dt><span id="gl-vertex">Vertex</span></dt>
+<dd>
+A corner or a point where lines meet. (<a href="./ch04/4-2-vector-data-models.html">4.2 Vector Data Models</a>)
+</dd>
+<dt><span id="gl-viewshed-analysis">Viewshed analysis</span></dt>
+<dd>
+The processing of determining the areas visible from a specific location. (<a href="./ch08/8-4-surface-analysis-terrain-mapping.html">8.4 Surface Analysis: Terrain Mapping</a>)
+</dd>
+<dt><span id="gl-warm-colors">Warm colors</span></dt>
+<dd>
+The yellows and reds of the color spectrum associated with fire, heat, sun, and warmer temperatures. (<a href="./ch09/9-1-color.html">9.1 Color</a>)
+</dd>
+<dt><span id="gl-watershed-analyses">Watershed analyses</span></dt>
+<dd>
+The process of determining the direction of water flow over a desired area. (<a href="./ch08/8-4-surface-analysis-terrain-mapping.html">8.4 Surface Analysis: Terrain Mapping</a>)
+</dd>
+<dt><span id="gl-world-file">World file</span></dt>
+<dd>
+A plaintext data file that specifies the locations and transformations of a feature dataset. (<a href="./ch05/5-3-file-formats.html">5.3 File Formats</a>)
+</dd>
+</dl>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./ch10/10-2-gis-project-management-tools-and-techniques.html" class="pagination-link" aria-label="10.2 GIS Project Management Tools and Techniques">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">10.2 GIS Project Management Tools and Techniques</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
